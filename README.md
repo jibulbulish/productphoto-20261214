@@ -1,8 +1,8 @@
 # The Product Photo Prompt Formula
 
-![Python](https://img.shields.io/badge/Python-3-stdlib-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
-![Entry](https://img.shields.io/badge/entry.txt-%E2%89%A4780%20chars-orange)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/jibulbulish/productphoto-20261214/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/jibulbulish/productphoto-20261214/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
 
 A reusable fill-in prompt formula plus one filled example that turns any
 small product into a studio-quality e-commerce photo. Every photographic
